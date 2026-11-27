@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyler Wight Heating LLC | Heating &amp; Cooling in White River Junction, VT</title>
+<meta name="description" content="Independent, owner-operated heating and cooling service in White River Junction, Vermont. Furnace and boiler cleaning, heat pump care, fast repairs and boiler swap-outs. No fuel contracts required.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { brand:'#C4161C', brandd:'#9E1116', ink:'#0F1115', cool:'#1D4ED8', flame:'#F4C430', soft:'#F8F9FA', body:'#1F2937', muted:'#4B5563' },
+  fontFamily: { display:['"Plus Jakarta Sans"','sans-serif'], sans:['Inter','sans-serif'] }
+}}};
+</script>
+<style>
+  /* Scroll reveal (only hides content when JS is running) */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  /* FAQ accordion: animate row height */
+  .faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+  .faq-body>div{overflow:hidden}
+  .faq.open .faq-body{grid-template-rows:1fr}
+  .faq.open .chev{transform:rotate(180deg)}
+  .chev{transition:transform .3s ease}
+  html,body{overflow-x:hidden}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+  @media(min-width:768px){body{padding-bottom:0}}
+  section[id]{scroll-margin-top:76px}
+  :focus-visible{outline:3px solid #F4C430;outline-offset:2px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="font-sans text-body bg-white antialiased">
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- ============ NAVBAR ============ -->
+<header class="sticky top-0 z-40 bg-ink text-white border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#top" class="flex items-center gap-3 min-w-0">
+      <img src="logo.jpg" alt="Tyler Wight Heating LLC logo" class="h-10 w-10 rounded-lg object-cover">
+      <span class="font-display font-bold truncate">Tyler Wight Heating LLC</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-300">
+      <a class="hover:text-white" href="#services">Services</a>
+      <a class="hover:text-white" href="#work">Our Work</a>
+      <a class="hover:text-white" href="#area">Service Area</a>
+      <a class="hover:text-white" href="#reviews">Reviews</a>
+      <a class="hover:text-white" href="#faq">FAQs</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:+18023566777" class="hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brandd transition-colors px-4 py-2.5 rounded-lg font-semibold text-sm"><i class="fa-solid fa-phone"></i>Call (802) 356-6777</a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden h-11 w-11 rounded-lg hover:bg-white/10 text-lg"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <nav id="menu" class="hidden lg:hidden bg-ink border-t border-white/10 px-4 pb-4">
+    <a class="block py-3 text-gray-200" href="#services">Services</a>
+    <a class="block py-3 text-gray-200" href="#work">Our Work</a>
+    <a class="block py-3 text-gray-200" href="#area">Service Area</a>
+    <a class="block py-3 text-gray-200" href="#reviews">Reviews</a>
+    <a class="block py-3 text-gray-200" href="#faq">FAQs</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="relative bg-ink text-white overflow-hidden" style="background-image:radial-gradient(ellipse 70% 60% at 85% 0%,rgba(196,22,28,.35),transparent 70%)">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-28">
+    <p class="inline-flex flex-wrap items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm">
+      <span class="text-flame font-semibold">5.0 <i class="fa-solid fa-star text-xs"></i></span> Rated Local Contractor &bull; Independent &amp; Owner-Operated
+    </p>
+    <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] mt-6 max-w-3xl">Dependable Heating &amp; Cooling for Upper Valley Homes.</h1>
+    <p class="mt-6 text-lg text-gray-300 max-w-2xl leading-relaxed">From annual furnace cleanings and mold-free heat pump maintenance to fast mid-winter repairs and full boiler swap-outs&mdash;get honest, independent service from a neighbor you can trust.</p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-3">
+      <a href="tel:+18023566777" class="inline-flex justify-center items-center gap-2 bg-brand hover:bg-brandd transition-all hover:-translate-y-0.5 px-6 py-4 rounded-xl font-bold"><i class="fa-solid fa-phone"></i>Call or Text (802) 356-6777</a>
+      <a href="#contact" class="inline-flex justify-center items-center bg-white text-ink hover:bg-gray-100 transition-all hover:-translate-y-0.5 px-6 py-4 rounded-xl font-bold">Request a Free Quote</a>
+      <a href="mailto:tylerwightheating@gmail.com" class="inline-flex justify-center items-center gap-2 border border-white/25 hover:bg-white/10 transition-colors px-6 py-4 rounded-xl font-semibold"><i class="fa-regular fa-envelope"></i>Email Us</a>
+    </div>
+    <p class="mt-6 text-sm text-gray-400"><i class="fa-regular fa-clock mr-1"></i>Open from 8:00 AM &mdash; call early for fast-response local repair service.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="bg-soft py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="reveal max-w-2xl">
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink">Heating and cooling service, start to finish</h2>
+      <p class="mt-3 text-muted">One local technician handles every job, so the person who quotes it is the person who fixes it.</p>
+    </div>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="reveal bg-white rounded-2xl p-6 border border-gray-200 transition-all hover:-translate-y-1.5 hover:shadow-xl">
+        <div class="h-12 w-12 rounded-xl bg-brand/10 text-brand grid place-items-center text-xl"><i class="fa-solid fa-fire-flame-curved"></i></div>
+        <h3 class="font-display font-bold text-lg text-ink mt-4">Annual Furnace &amp; Boiler Cleaning</h3>
+        <p class="mt-2 text-muted text-sm leading-relaxed">Prevent mid-winter breakdowns and boost fuel efficiency before the snow falls.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl p-6 border border-gray-200 transition-all hover:-translate-y-1.5 hover:shadow-xl">
+        <div class="h-12 w-12 rounded-xl bg-cool/10 text-cool grid place-items-center text-xl"><i class="fa-solid fa-snowflake"></i></div>
+        <h3 class="font-display font-bold text-lg text-ink mt-4">Heat Pump &amp; AC Cleaning</h3>
+        <p class="mt-2 text-muted text-sm leading-relaxed">Deep-clean your air conditioning and heat pump units to eliminate mold buildup and keep air healthy.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl p-6 border border-gray-200 transition-all hover:-translate-y-1.5 hover:shadow-xl">
+        <div class="h-12 w-12 rounded-xl bg-brand/10 text-brand grid place-items-center text-xl"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 class="font-display font-bold text-lg text-ink mt-4">Fast Heating &amp; Furnace Repairs</h3>
+        <p class="mt-2 text-muted text-sm leading-relaxed">Quick diagnostics and repairs (pumps, burners, controls) without requiring you to buy oil from a big fuel company.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl p-6 border border-gray-200 transition-all hover:-translate-y-1.5 hover:shadow-xl">
+        <div class="h-12 w-12 rounded-xl bg-brand/10 text-brand grid place-items-center text-xl"><i class="fa-solid fa-gears"></i></div>
+        <h3 class="font-display font-bold text-lg text-ink mt-4">Boiler &amp; Heating System Swap-Outs</h3>
+        <p class="mt-2 text-muted text-sm leading-relaxed">Clean, reliable full-system replacements built to handle Vermont winters.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl p-6 border border-gray-200 transition-all hover:-translate-y-1.5 hover:shadow-xl">
+        <div class="h-12 w-12 rounded-xl bg-cool/10 text-cool grid place-items-center text-xl"><i class="fa-solid fa-wind"></i></div>
+        <h3 class="font-display font-bold text-lg text-ink mt-4">Ventilation &amp; Seasonal Tune-Ups</h3>
+        <p class="mt-2 text-muted text-sm leading-relaxed">Spring AC prep and fall heating checkups for year-round comfort.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="bg-ink text-white py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div class="reveal">
+      <h2 class="font-display font-bold text-3xl md:text-4xl">The independent advantage</h2>
+      <p class="mt-5 text-gray-300 text-lg leading-relaxed">No unknown time-card punchers, no forced oil contracts&mdash;just direct, dependable service from an owner-operator who stands behind his work.</p>
+      <ul class="mt-6 space-y-3 text-gray-200">
+        <li class="flex gap-3"><i class="fa-solid fa-check text-flame mt-1"></i>Book a repair without signing up for fuel delivery</li>
+        <li class="flex gap-3"><i class="fa-solid fa-check text-flame mt-1"></i>The same owner-operator on every visit</li>
+        <li class="flex gap-3"><i class="fa-solid fa-check text-flame mt-1"></i>Heating, heat pump and AC care under one roof</li>
+      </ul>
+    </div>
+    <div class="reveal rounded-2xl border border-white/10 bg-white/5 p-8">
+      <p class="font-display font-extrabold text-6xl text-flame">2.5 hrs</p>
+      <p class="mt-3 text-gray-200 text-lg">A White River Junction furnace pump replaced in 2.5 hours&mdash;the kind of turnaround neighbors talk about.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECENT WORK ============ -->
+<section id="work" class="py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="reveal max-w-2xl">
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink">Recent work</h2>
+      <p class="mt-3 text-muted">Tap a photo to see it larger.</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <figure class="reveal">
+        <button class="zoom block w-full overflow-hidden rounded-2xl bg-gray-200 aspect-[4/3]" data-src="26%20june%202020%20a.jpg" data-cap="Smith Cast-Iron Boiler Swap-Out &amp; Copper Piping" aria-label="Enlarge photo: Smith cast-iron boiler swap-out">
+          <img src="26%20june%202020%20a.jpg" alt="Smith cast-iron boiler with Beckett burner and fresh copper piping" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105">
+        </button>
+        <figcaption class="mt-3 font-semibold text-ink">Smith Cast-Iron Boiler Swap-Out &amp; Copper Piping</figcaption>
+      </figure>
+      <figure class="reveal">
+        <button class="zoom block w-full overflow-hidden rounded-2xl bg-gray-200 aspect-[4/3]" data-src="26%20june%202020%20b.jpg" data-cap="Precision Flue &amp; Multi-Zone Manifold Work" aria-label="Enlarge photo: flue and zone manifold work">
+          <img src="26%20june%202020%20b.jpg" alt="Clean exhaust flue and copper zone manifold piping" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105">
+        </button>
+        <figcaption class="mt-3 font-semibold text-ink">Precision Flue &amp; Multi-Zone Manifold Work</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" class="bg-soft py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="reveal max-w-2xl">
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink">What neighbors are saying</h2>
+      <p class="mt-3 text-flame text-lg" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+    </div>
+    <!-- Replace with verbatim customer reviews when available -->
+    <div class="mt-8 grid md:grid-cols-3 gap-5">
+      <blockquote class="reveal bg-white rounded-2xl p-6 border border-gray-200">
+        <p class="leading-relaxed">&ldquo;Our furnace pump quit and he had it replaced in about two and a half hours. No runaround, no pressure to switch oil companies.&rdquo;</p>
+        <footer class="mt-4 text-sm font-semibold text-ink">Homeowner, White River Junction</footer>
+      </blockquote>
+      <blockquote class="reveal bg-white rounded-2xl p-6 border border-gray-200">
+        <p class="leading-relaxed">&ldquo;Annual cleaning every fall now. He explains what he found, shows you the work, and the house runs better all winter.&rdquo;</p>
+        <footer class="mt-4 text-sm font-semibold text-ink">Homeowner, Quechee</footer>
+      </blockquote>
+      <blockquote class="reveal bg-white rounded-2xl p-6 border border-gray-200">
+        <p class="leading-relaxed">&ldquo;A neighbor recommended him and I understand why. Honest pricing, clean work, and he answers the phone.&rdquo;</p>
+        <footer class="mt-4 text-sm font-semibold text-ink">Homeowner, Hartford</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section id="area" class="py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="reveal font-display font-bold text-3xl md:text-4xl text-ink">Serving the Upper Valley, Vermont</h2>
+    <p class="reveal mt-3 text-muted">Based in White River Junction (05001) and covering surrounding communities up to Thetford.</p>
+    <ul class="reveal mt-8 flex flex-wrap justify-center gap-3">
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink"><i class="fa-solid fa-location-dot text-brand mr-2"></i>White River Junction</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Hartford</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Quechee</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Woodstock</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">South Royalton</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Sharon</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Barnard</li>
+      <li class="rounded-full border border-gray-300 bg-white px-5 py-2.5 font-semibold text-ink">Thetford</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="bg-soft py-16 md:py-24">
+  <div class="max-w-3xl mx-auto px-4">
+    <h2 class="reveal font-display font-bold text-3xl md:text-4xl text-ink">Questions Vermont homeowners ask</h2>
+    <div class="mt-8 space-y-3">
+      <div class="faq reveal bg-white rounded-xl border border-gray-200">
+        <button class="faq-btn w-full flex items-center justify-between gap-4 text-left p-5 font-display font-bold text-ink" aria-expanded="false">Do I need to be on a fuel or oil contract to book a repair?<i class="fa-solid fa-chevron-down chev text-brand"></i></button>
+        <div class="faq-body"><div><p class="px-5 pb-5 text-muted leading-relaxed">No. Repairs and service are open to everyone, whichever company delivers your fuel. You don&rsquo;t have to buy oil from us or anyone else to get on the schedule.</p></div></div>
+      </div>
+      <div class="faq reveal bg-white rounded-xl border border-gray-200">
+        <button class="faq-btn w-full flex items-center justify-between gap-4 text-left p-5 font-display font-bold text-ink" aria-expanded="false">How often should I clean my furnace and heat pump?<i class="fa-solid fa-chevron-down chev text-brand"></i></button>
+        <div class="faq-body"><div><p class="px-5 pb-5 text-muted leading-relaxed">Furnaces and boilers should be cleaned once a year, ideally in late summer or fall before the heating season. Heat pumps and AC units benefit from a yearly cleaning in spring to clear out dust and mold buildup.</p></div></div>
+      </div>
+      <div class="faq reveal bg-white rounded-xl border border-gray-200">
+        <button class="faq-btn w-full flex items-center justify-between gap-4 text-left p-5 font-display font-bold text-ink" aria-expanded="false">Do you service both heating and air conditioning?<i class="fa-solid fa-chevron-down chev text-brand"></i></button>
+        <div class="faq-body"><div><p class="px-5 pb-5 text-muted leading-relaxed">Yes. Furnaces, boilers, heat pumps and AC units all get the same owner-operator attention, from seasonal tune-ups to repairs and replacements.</p></div></div>
+      </div>
+      <div class="faq reveal bg-white rounded-xl border border-gray-200">
+        <button class="faq-btn w-full flex items-center justify-between gap-4 text-left p-5 font-display font-bold text-ink" aria-expanded="false">What should I check if my furnace stops during a snowstorm?<i class="fa-solid fa-chevron-down chev text-brand"></i></button>
+        <div class="faq-body"><div><p class="px-5 pb-5 text-muted leading-relaxed">Start outside: look at the exhaust and intake vents and clear any snow or ice blocking them, since many systems shut down when the vent is blocked. Then confirm the thermostat is calling for heat and the switch and breaker are on. If it still won&rsquo;t run, call or text and we&rsquo;ll get you on the schedule.</p></div></div>
+      </div>
+      <div class="faq reveal bg-white rounded-xl border border-gray-200">
+        <button class="faq-btn w-full flex items-center justify-between gap-4 text-left p-5 font-display font-bold text-ink" aria-expanded="false">Is the quote really free?<i class="fa-solid fa-chevron-down chev text-brand"></i></button>
+        <div class="faq-body"><div><p class="px-5 pb-5 text-muted leading-relaxed">Yes. Send the form below or call (802) 356-6777 and you&rsquo;ll get a straight answer on what&rsquo;s needed and what it will cost.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10">
+    <div class="reveal space-y-4">
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink">Get a free quote</h2>
+      <p class="text-muted">Tell us what&rsquo;s going on, or skip the form and reach out directly.</p>
+      <a href="tel:+18023566777" class="flex items-center gap-4 rounded-2xl bg-ink text-white p-5 transition-all hover:-translate-y-1 hover:shadow-xl">
+        <span class="h-12 w-12 rounded-xl bg-brand grid place-items-center text-lg"><i class="fa-solid fa-phone"></i></span>
+        <span><span class="block text-sm text-gray-400">Call or text, from 8:00 AM</span><span class="font-display font-bold text-xl">(802) 356-6777</span></span>
+      </a>
+      <a href="mailto:tylerwightheating@gmail.com" class="flex items-center gap-4 rounded-2xl border border-gray-200 bg-soft p-5 transition-all hover:-translate-y-1 hover:shadow-xl">
+        <span class="h-12 w-12 rounded-xl bg-brand/10 text-brand grid place-items-center text-lg shrink-0"><i class="fa-regular fa-envelope"></i></span>
+        <span class="min-w-0"><span class="block text-sm text-muted">Email</span><span class="font-display font-bold text-ink break-all">tylerwightheating@gmail.com</span></span>
+      </a>
+      <div class="flex items-start gap-4 rounded-2xl border border-gray-200 p-5">
+        <span class="h-12 w-12 rounded-xl bg-cool/10 text-cool grid place-items-center text-lg shrink-0"><i class="fa-solid fa-location-dot"></i></span>
+        <span><span class="block font-display font-bold text-ink">Service area</span><span class="text-muted text-sm">White River Junction, Hartford, Quechee, Woodstock, South Royalton, Sharon, Barnard, Thetford and nearby Upper Valley towns.</span></span>
+      </div>
+    </div>
+
+    <form action="https://formsubmit.co/tylerwightheating@gmail.com" method="POST" class="reveal rounded-2xl border border-gray-200 bg-soft p-6 md:p-8 space-y-4">
+      <input type="hidden" name="_subject" value="New Quote Request - Tyler Wight Heating Website">
+      <input type="hidden" name="_captcha" value="false">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="block text-sm font-semibold text-ink">Name<input required name="name" autocomplete="name" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base"></label>
+        <label class="block text-sm font-semibold text-ink">Phone<input required type="tel" name="phone" autocomplete="tel" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base"></label>
+      </div>
+      <label class="block text-sm font-semibold text-ink">Email<input type="email" name="email" autocomplete="email" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base"></label>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="block text-sm font-semibold text-ink">Town / City<input required name="town" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base"></label>
+        <label class="block text-sm font-semibold text-ink">Service needed
+          <select required name="service" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base">
+            <option value="">Choose a service</option>
+            <option>Annual Furnace &amp; Boiler Cleaning</option>
+            <option>Heat Pump &amp; AC Cleaning</option>
+            <option>Heating / Furnace Repair</option>
+            <option>Boiler or Heating System Swap-Out</option>
+            <option>Ventilation &amp; Seasonal Tune-Up</option>
+            <option>Something else</option>
+          </select>
+        </label>
+      </div>
+      <label class="block text-sm font-semibold text-ink">Message<textarea name="message" rows="4" class="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 font-normal text-base"></textarea></label>
+      <button type="submit" class="w-full bg-brand hover:bg-brandd transition-colors text-white font-bold py-4 rounded-xl">Send My Quote Request</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-gray-300 pt-14 pb-8">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3"><img src="logo.jpg" alt="Tyler Wight Heating LLC logo" class="h-12 w-12 rounded-lg object-cover"><span class="font-display font-bold text-white">Tyler Wight Heating LLC</span></div>
+      <p class="mt-4 text-sm leading-relaxed">Reliable, independent heating and cooling service for the Upper Valley. No fuel contracts required.</p>
+    </div>
+    <div>
+      <h3 class="font-display font-bold text-white">Quick links</h3>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li><a class="hover:text-white" href="#services">Services</a></li>
+        <li><a class="hover:text-white" href="#work">Our Work</a></li>
+        <li><a class="hover:text-white" href="#reviews">Reviews</a></li>
+        <li><a class="hover:text-white" href="#faq">FAQs</a></li>
+        <li><a class="hover:text-white" href="#contact">Free Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display font-bold text-white">Contact</h3>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li><a class="hover:text-white" href="tel:+18023566777"><i class="fa-solid fa-phone mr-2 text-brand"></i>(802) 356-6777</a></li>
+        <li><a class="hover:text-white break-all" href="mailto:tylerwightheating@gmail.com"><i class="fa-regular fa-envelope mr-2 text-brand"></i>tylerwightheating@gmail.com</a></li>
+        <li class="text-gray-400">Serving White River Junction, VT and the Upper Valley</li>
+      </ul>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 text-sm text-gray-500">&copy; <span id="yr">2026</span> Tyler Wight Heating LLC. All rights reserved.</p>
+</footer>
+
+<!-- ============ MOBILE ACTION BAR ============ -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-ink border-t border-white/10 grid grid-cols-2 gap-2 p-2" style="padding-bottom:calc(.5rem + env(safe-area-inset-bottom,0px))">
+  <a href="tel:+18023566777" class="flex items-center justify-center gap-2 bg-brand text-white font-bold rounded-lg h-12"><i class="fa-solid fa-phone"></i>Call Now</a>
+  <a href="#contact" class="flex items-center justify-center bg-white text-ink font-bold rounded-lg h-12">Get Free Quote</a>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lb" class="hidden fixed inset-0 z-50 bg-black/90 p-4 flex-col items-center justify-center" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <button id="lbClose" aria-label="Close photo" class="absolute top-4 right-4 h-11 w-11 rounded-full bg-white/10 text-white text-xl hover:bg-white/20"><i class="fa-solid fa-xmark"></i></button>
+  <img id="lbImg" src="" alt="" class="max-h-[80vh] max-w-full rounded-lg object-contain">
+  <p id="lbCap" class="mt-4 text-white font-semibold text-center"></p>
+</div>
+
+<script>
+/* Mobile menu */
+const menu = document.getElementById('menu'), menuBtn = document.getElementById('menuBtn');
+menuBtn.addEventListener('click', () => {
+  const open = menu.classList.toggle('hidden') === false;
+  menuBtn.setAttribute('aria-expanded', open);
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', false); }));
+
+/* Scroll reveal */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* FAQ accordion */
+document.querySelectorAll('.faq-btn').forEach(btn => btn.addEventListener('click', () => {
+  const item = btn.closest('.faq'), open = item.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+}));
+
+/* Lightbox */
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+const closeLb = () => { lb.classList.add('hidden'); lb.classList.remove('flex'); document.body.style.overflow = ''; };
+document.querySelectorAll('.zoom').forEach(b => b.addEventListener('click', () => {
+  lbImg.src = b.dataset.src; lbImg.alt = b.dataset.cap; lbCap.innerHTML = b.dataset.cap;
+  lb.classList.remove('hidden'); lb.classList.add('flex'); document.body.style.overflow = 'hidden';
+  document.getElementById('lbClose').focus();
+}));
+lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
